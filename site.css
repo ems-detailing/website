@@ -62,7 +62,7 @@ h1 em { font-style: normal; color: var(--color-accent-600); }
 .head p { max-width: 46ch; color: var(--color-neutral-800); }
 .group { display: grid; grid-template-columns: 280px 1fr; border-top: 2px solid var(--color-text); }
 .group > h3 { padding: 24px clamp(20px, 3vw, 40px); font-size: 24px; background: var(--color-surface); border-right: 2px solid var(--color-text); }
-.svc { display: grid; grid-template-columns: 1fr 190px auto; gap: var(--space-2) var(--space-6); align-items: center; padding: 22px clamp(20px, 3vw, 40px); }
+.svc { display: grid; grid-template-columns: 1fr 190px 160px; gap: var(--space-2) var(--space-6); align-items: center; padding: 22px clamp(20px, 3vw, 40px); }
 .svc + .svc { border-top: 1px solid var(--color-divider); }
 .svc h4 { margin: 0 0 4px; font-size: 19px; letter-spacing: -0.015em; }
 .svc p { font-size: 15px; color: var(--color-neutral-800); max-width: 56ch; }
